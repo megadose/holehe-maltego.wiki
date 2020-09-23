@@ -10,7 +10,7 @@
 # Third step click
 ![](https://raw.githubusercontent.com/megadose/holehe-maltego/master/installation-image/3.png)
 
-# Fourd step click
+# Fourth step click
 ![](https://raw.githubusercontent.com/megadose/holehe-maltego/master/installation-image/4.png)
 
 # The entities are imported now you have to install the transformations already you have to install holehe ( pip3 install holehe)
